@@ -115,3 +115,16 @@ python -m booking_simulator.smoke
 ```
 
 The [assessment contract](docs/assessment.md) describes public practice, protected grading and evidence review.
+
+## Release management
+
+See [CHANGELOG.md](CHANGELOG.md) for versioned project changes. Releases use
+semantic versioning and annotated Git tags. A maintainer verifies the CI
+result for the exact release commit, creates the tag on that commit and
+publishes matching GitHub release notes. Pre-releases are engineering baselines,
+not production-readiness claims. Published tags are not moved; corrections
+are released under a new version.
+
+The project is distributed under the [MIT License](LICENSE). Its Python
+implementation uses the standard library; development and CI tooling (including
+Git and GitHub Actions) are separate dependencies.
